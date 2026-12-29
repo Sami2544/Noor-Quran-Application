@@ -105,3 +105,30 @@ input,select{width:100%;padding:12px;border:1px solid var(--line);border-radius:
 @media(max-width:580px){#pages{justify-self:stretch}#surah{min-width:0;max-width:36vw;white-space:normal;line-height:1.2}}
 @media(max-width:950px){.bar{padding:12px;gap:4px}.bar h1{font-size:20px}.bar small{font-size:10px}}
 @media(max-width:760px){.wide .paper{direction:rtl}}
+#practice{background:#116754;color:white;padding:0 16px}
+@media(max-width:960px){nav{gap:2px;padding:0 8px}nav button,#practice{padding:0 7px}.brand{margin-right:0}}
+@media(max-width:400px){nav #night,nav #prefs,nav #saved,nav #search{padding:0 5px}.brand img{display:none}}
+dialog.study{width:min(94vw,620px);max-height:92dvh;background:var(--bg)}
+.study .bar{position:sticky;top:0;background:var(--card);z-index:2}
+.study #modal{padding:16px}
+.study button,.study select,.study input{border-radius:12px;border:1px solid var(--line);background:var(--card);padding:10px;height:auto;white-space:normal;min-height:44px;max-width:100%}
+.study button:hover,.study button:focus-visible{border-color:var(--green);background:var(--tint)}
+.study .hero{background:radial-gradient(ellipse at right top,#30836d,transparent 65%),#103d36;color:#fff;padding:20px;border-radius:16px;margin-bottom:14px}
+.study h2{font:25px Lora;margin:6px 0 12px}
+.study small{font:700 11px Manrope;letter-spacing:1.3px;text-transform:uppercase}
+.study .grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px;margin:12px 0}
+.study .tile{display:block;text-align:left;padding:13px;line-height:1.5}
+.tile span{display:block;font-size:12px;color:var(--muted);font-weight:500}
+.tile b{display:block;font:18px Lora;color:var(--green);margin-bottom:6px}
+.study .arab{font:29px/1.95 Q;text-align:center;direction:rtl}
+.study .primary{background:#116754;color:white}
+.study .primary:hover,.study .primary:focus-visible{background:#155044}
+.study .tray{display:flex;flex-wrap:wrap;gap:7px;align-items:center;justify-content:center;margin:12px 0}
+.study .card{border-radius:15px;padding:16px;background:var(--paper);margin:12px 0;text-align:center}
+.study .tray .arab{padding:2px 10px;font-size:24px}
+.study .grid .arab{font-size:23px}
+.study input{width:100%}
+.study audio{width:100%}
+.study .result{color:var(--green);font-weight:800;text-align:center}
+.study progress{width:100%;accent-color:#daa956;height:7px}
+@media(max-width:460px){.study #modal{padding:10px}.study .tile{padding:9px;font-size:13px}.study .grid{gap:6px}}

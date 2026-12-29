@@ -17,3 +17,6 @@ Use the chapter, juz or page controls. Type / for search or use arrow keys to ch
 - Arabic commentary from Tafsir al-Muyassar via https://github.com/spa5k/tafsir_api (ar-tafsir-muyassar).
 - Scheherazade New, Lora, Manrope. Font license files included.
 - Text and recitation rights remain with their respective providers. Review their terms and obtain any required permissions before public redistribution. Automated checks cover counts and alignment. This digital layout has not received independent scholarly review.
+
+## Practice
+Select an ayah in the reader, open Practice, and choose a starting point and session length. Sessions can continue across pages and surahs. Sequence exercises use consecutive groups of three. Gradual recall is self-rated. Writing uses normalized Arabic spelling without requiring diacritics. First-try results stay in local browser storage. Audio needs internet access. Recording needs a supported browser, HTTPS and microphone permission. Temporary recordings are discarded when leaving an exercise.
