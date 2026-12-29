@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Noor · Quran Reader</title>
+<link rel="preload" as="font" type="font/ttf" crossorigin href="arabic.ttf">
+<link rel="stylesheet" href="style.css"><link rel="icon" href="mark.svg">
+</head>
+<body>
+<header><nav>
+<a class="brand" href="#p1"><img alt="" src="mark.svg">Noor</a>
+<button class="selected" id="read" data-i="book">Reader</button>
+<button id="saved" data-i="bookmark">Bookmarks</button>
+<div class="spacer"></div>
+<button id="search" data-i="search" aria-label="Search Quran"><span>Search Quran</span><kbd>/</kbd></button>
+<button id="night" data-i="moon" aria-label="Toggle dark mode"></button>
+<button id="prefs" data-i="settings" aria-label="Reading settings"></button>
+</nav></header>
+<main>
+<section class="tools" aria-label="Reading navigation">
+<button id="surah"></button>
+<button id="juz"></button>
+<div id="pages">
+<button id="prev" aria-label="Previous page" data-i="left"></button>
+<button id="page"></button>
+<button id="next" aria-label="Next page" data-i="right"></button>
+</div>
+<div class="spacer"></div>
+<button id="focusMode" data-i="wide" aria-label="Toggle full width"></button>
+<button id="play"></button>
+</section>
+<section class="layout">
+<div class="paper">
+<div class="edge">
+<div id="sheet" dir="rtl" lang="ar"></div>
+</div>
+<div class="foot"><span id="pageNum"></span></div>
+</div>
+<aside id="aside">
+<div class="bar"><div><h1 id="translationTitle">Translation</h1><small id="sourceTitle">English · Saheeh International</small></div><div class="spacer"></div><button id="language" title="Switch language">العربية</button><button id="hide" data-i="panel" aria-label="Hide translation"></button></div>
+<div id="translations"></div>
+</aside>
+</section>
+<footer><span>Hafezi &nbsp; · &nbsp; 15 lines &nbsp; · &nbsp; Tap a word for meaning</span><button id="about" data-i="info">Sources</button></footer>
+</main>
+<dialog><div class="bar"><h1 id="heading"></h1><button data-i="close" id="close" aria-label="Close"></button></div><div id="modal"></div></dialog>
+<div id="tip" hidden></div><div role="status" id="status" hidden></div>
+<script src="text.js"></script><script src="app.js"></script></body></html>
